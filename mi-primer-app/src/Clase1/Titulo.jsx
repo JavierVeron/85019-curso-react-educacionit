@@ -1,7 +1,7 @@
 function Titulo() {
     return (
         <>
-            <h1 className="educacionIT espaciado">Educación IT</h1>
+            <h1 className="educacionIT">Educación IT</h1>
         </>
     )
 }

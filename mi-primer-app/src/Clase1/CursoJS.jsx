@@ -1,6 +1,6 @@
 const CursoJS = () => {
     return (
-        <span>JavaScript</span>
+        <span className="fw-bold">JavaScript</span>
     )
 }
 

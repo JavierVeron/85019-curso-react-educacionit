@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "nombre": "Javascript desde cero",
+        "descripcion": "Aprende a programar con el lenguaje más utilizado en internet para el desarrollo frontend de sitios webs.",
+        "precio_promo": 116100,
+        "precio_lista": 193500,
+        "duracion": "5 semanas (18 h)",
+        "nivel": "principiante",
+        "graduados": 15151,
+        "rate": 4.72
+    },
+    {
+        "id": 2,
+        "nombre": "Javascript Desarrollador Avanzado",
+        "descripcion": "Domina la técnica avanzada de programación multiparadigma en ECMAScript y avanza en tu camino como desarrollador frontend.",
+        "precio_promo": 268400,
+        "precio_lista": 447400,
+        "duracion": "8 semanas (30 h)",
+        "nivel": "intermedio",
+        "graduados": 6165,
+        "rate": 4.68
+    },
+    {
+        "id": 3,
+        "nombre": "Javascript PWA (Progressive Web App)",
+        "descripcion": "Aprende a desarrollar aplicaciones web progresivas con JavaScript. Desarrolla sitios con el mayor rendimiento posible y aprende a desarrollar aplicaciones mobiles en JS simulando apps nativas.",
+        "precio_promo": 232100,
+        "precio_lista": 386900,
+        "duracion": "5 semanas (20 h)",
+        "nivel": "avanzado",
+        "graduados": 476,
+        "rate": 4.58
+    },
+    {
+        "id": 4,
+        "nombre": "Node.js Backend",
+        "descripcion": "Ingresa al mundo de Node. JS, el lenguaje que ofrece la mayor velocidad de procesamiento a tus aplicaciones.",
+        "precio_promo": 449900,
+        "precio_lista": 749700,
+        "duracion": "10 semanas (40 h)",
+        "nivel": "intermedio",
+        "graduados": 2109,
+        "rate": 4.62
+    },
+    {
+        "id": 5,
+        "nombre": "React.JS",
+        "descripcion": "Domina la librería JavaScript más demandada en la industria para el desarrollo front end y construye un proyecto con las mejores prácticas del mercado laboral.",
+        "precio_promo": 304700,
+        "precio_lista": 507900,
+        "duracion": "8 semanas (30 h)",
+        "nivel": "avanzado",
+        "graduados": 3089,
+        "rate": 4.63
+    },
+    {
+        "id": 6,
+        "nombre": "Angular",
+        "descripcion": "Domina este framework altamente demandado para el desarrollo de aplicaciones profesionales. Capacítate con prácticas reales y lleva tus habilidades de JavaScript al siguiente nivel como desarrollador Front-End.",
+        "precio_promo": 174100,
+        "precio_lista": 290100,
+        "duracion": "5 semanas (18 h)",
+        "nivel": "avanzado",
+        "graduados": 1725,
+        "rate": 4.64
+    },
+    {
+        "id": 7,
+        "nombre": "Vue.JS",
+        "descripcion": "Crea aplicaciones reactivas y componentes web reutilizables para desarrollar interfaces dinámicas. Domina el framework con mayor potencial de la industria.",
+        "precio_promo": 159600,
+        "precio_lista": 266000,
+        "duracion": "5 semanas (15 h)",
+        "nivel": "avanzado",
+        "graduados": 217,
+        "rate": 4.48
+    }
+]

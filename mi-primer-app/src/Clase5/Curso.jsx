@@ -1,0 +1,47 @@
+import { useParams } from "react-router-dom"
+import cursosJSON from "./cursos.json"
+
+const Curso = () => {
+    const {id} = useParams();
+    const curso = cursosJSON.find(item => item.id == id);
+
+    return (
+        <>
+            <div className="container-fluid text-white colorFondoAzul py-5">
+                <div className="container">
+                    <div className="row">
+                        <div className="col">
+                            <p>
+                                <span className="px-4 py-2 rounded-2" style={{backgroundColor:"#bdeb08"}}>Cursos online en vivo</span>
+                                <span className="px-4 py-2 rounded-2 mx-3" style={{backgroundColor:"#35ed25"}}><i className="bi bi-mortarboard-fill"></i> <b>{curso.graduados} graduados</b></span>
+                                <span className="py-2" style={{color:"#bdeb08"}}><i className="bi bi-star-fill"></i><i className="bi bi-star-half"></i> <b>{curso.rate}</b></span>
+                            </p>
+                            <h1 className="fw-bold">{curso.nombre}</h1>
+                            <p>{curso.descripcion}</p>
+                            <p>
+                                <button className="btn btn-light">Ver Fechas</button>
+                                <span className="mx-3"><i className="bi bi-people-fill"></i> Promedio de 20 personas por curso</span>
+                                <span><i className="bi bi-award-fill"></i> Certificación</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div className="container my-5">
+                <div className="row">
+                    <div className="col">
+                        <h2 className="fw-bold">Certifica tus conocimientos</h2>
+                        <p>El certificado tiene el respaldo de más de 9.000 empresas que confían en nosotros para reclutar talentos.</p>
+                        <ul>
+                            <li>Todas las clases quedan grabadas.</li>
+                            <li>Al ver las clases grabadas, automáticamente se te asigna el presente.</li>
+                            <li>Recibirás el certificado asistiendo a las clases en vivo o viéndolas grabadas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </>
+    )
+}
+
+export default Curso

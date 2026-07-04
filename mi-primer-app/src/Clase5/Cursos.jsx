@@ -23,9 +23,10 @@ const Cursos = () => {
                     <h1 className="colorAzul fw-bold">Cursos</h1>
                     <p>Filtrar por Nivel:</p>
                     <p>
-                        <Link to={"/cursos?nivel=principiante"} className="btn btn-outline-primary rounded-5">principiante</Link>
-                        <Link to={"/cursos?nivel=intermedio"} className="btn btn-outline-primary mx-2 rounded-5">intermedio</Link>
-                        <Link to={"/cursos?nivel=avanzado"} className="btn btn-outline-primary rounded-5">avanzado</Link>
+                        <Link to={"/cursos"} className="btn btn-outline-primary mx-1 rounded-5">todos</Link>
+                        <Link to={"/cursos?nivel=principiante"} className="btn btn-outline-primary mx1 rounded-5">principiante</Link>
+                        <Link to={"/cursos?nivel=intermedio"} className="btn btn-outline-primary mx-1 rounded-5">intermedio</Link>
+                        <Link to={"/cursos?nivel=avanzado"} className="btn btn-outline-primary mx-1 rounded-5">avanzado</Link>
                     </p>
                 </div>
             </div>

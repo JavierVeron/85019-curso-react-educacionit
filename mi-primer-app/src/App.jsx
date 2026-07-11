@@ -12,6 +12,9 @@ import Layout from "./Clase6/Layout"
 import ThemeContextProvider from "./Clase6/Context/ThemeContext"
 import CartContextProvider from "./Clase6/Context/CartContext"
 import Carrito from "./Clase6/Carrito"
+import APIXML from "./Clase7/APIXML"
+import APIFetch from "./Clase7/APIFetch"
+import APIAxios from "./Clase7/APIAxios"
 
 function App() {
   return (
@@ -21,7 +24,7 @@ function App() {
           <Header />  
           <NavBar />
           <Routes>
-            <Route path="/" element={<Principal />} />
+            <Route path="/" element={<APIAxios />} />
             <Route path="/cursos" element={<Cursos />} />
             <Route path="/cursos/:id" element={<Cursos />} />
             <Route path="/empleos" element={<Empleos acceso={true} />} />
@@ -30,11 +33,6 @@ function App() {
             <Route path="/carrito" element={<Carrito />} />
             <Route path="*" element={<Error404 />} />
           </Routes>
-          <Layout curso={"Curso de React JS"}>
-            <p>Domina la librería JavaScript más demandada en la industria para el desarrollo front end y construye un proyecto con las mejores prácticas del mercado laboral.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, deleniti soluta aperiam perspiciatis aliquid adipisci accusantium quaerat debitis. Saepe pariatur delectus nulla velit aperiam! Nulla nisi corrupti perspiciatis quos blanditiis.</p>
-            <Error404 />
-          </Layout>
           <Footer />
         </ThemeContextProvider>
       </CartContextProvider>

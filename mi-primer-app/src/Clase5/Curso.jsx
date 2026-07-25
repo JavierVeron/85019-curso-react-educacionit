@@ -1,12 +1,19 @@
 import { useParams } from "react-router-dom"
 import cursosJSON from "./cursos.json"
-import { useContext } from "react";
-import { CartContext } from "../Clase6/Context/CartContext";
+import { useDispatch } from "react-redux";
+import { AGREGAR_PRODUCTO_ACTION } from "../Clase9/redux/CartAcions";
+/* import { useContext } from "react"; */
+/* import { CartContext } from "../Clase6/Context/CartContext"; */
 
 const Curso = () => {
     const {id} = useParams();
     const curso = cursosJSON.find(item => item.id == id);
-    const {agregarProducto} = useContext(CartContext);
+    /* const {agregarProducto} = useContext(CartContext); */
+    const dispatch = useDispatch();
+
+    const agregarProducto = (id) => {        
+        dispatch(AGREGAR_PRODUCTO_ACTION(id));
+    }
 
     return (
         <>

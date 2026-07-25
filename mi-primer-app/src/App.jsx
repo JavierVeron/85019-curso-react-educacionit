@@ -12,19 +12,18 @@ import Layout from "./Clase6/Layout"
 import ThemeContextProvider from "./Clase6/Context/ThemeContext"
 import CartContextProvider from "./Clase6/Context/CartContext"
 import Carrito from "./Clase6/Carrito"
-import APIXML from "./Clase7/APIXML"
-import APIFetch from "./Clase7/APIFetch"
-import APIAxios from "./Clase7/APIAxios"
+import Contador from "./Clase9/Contador"
+import Tareas from "./Clase9/Tareas"
 
 function App() {
   return (
     <>
-      <CartContextProvider>
+      {/* <CartContextProvider> */}
         <ThemeContextProvider>
           <Header />  
           <NavBar />
           <Routes>
-            <Route path="/" element={<APIAxios />} />
+            <Route path="/" element={<Cursos />} />
             <Route path="/cursos" element={<Cursos />} />
             <Route path="/cursos/:id" element={<Cursos />} />
             <Route path="/empleos" element={<Empleos acceso={true} />} />
@@ -35,7 +34,7 @@ function App() {
           </Routes>
           <Footer />
         </ThemeContextProvider>
-      </CartContextProvider>
+      {/* </CartContextProvider> */}
     </>
   )
 }
